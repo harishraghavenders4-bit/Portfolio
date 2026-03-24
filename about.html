@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>About | Harish Raghavender S</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="main-width">
+            <header>
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <span class="custom-logo">HR</span>
+                </a>
+
+                <nav>
+                    <div class="hamb" onclick="toggleMenu()">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About me</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                        <li>
+                            <a href="Harish_Raghavender_S_Resume.pdf" target="_blank">
+                                <i class="fa-solid fa-file-arrow-down"></i> Resume
+                            </a>
+                        </li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li class="btn"><a href="contact.html">Contact Me</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <section class="projects-section" style="padding: 50px 0;">
+                <div class="main-width" style="text-align: center; color: white;">
+
+                    <div class="content" id="about" style="max-width: 900px; margin: 0 auto 50px auto;">
+                        <div style="background-color: #1f1f1f; padding: 35px; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+                            <p style="font-size: 18px; color: #ddd; line-height: 1.6; margin: 0;">
+<strong style="color: #00c6ff; font-size: 1.1em;">HELLO! I'M HARISH RAGHAVENDER S</strong>, a B.Tech Artificial Intelligence and Machine Learning student from Panimalar Engineering College.
+
+<br><br>
+
+I am a Software Developer with strong expertise in Core Java, Python, JavaScript, Object-Oriented Programming (OOP), and Data Structures and Algorithms (DSA). I enjoy building scalable and responsive web applications using HTML5, CSS3, React JS, Tailwind CSS, Firebase, and MySQL, with a focus on clean architecture and user-friendly design.
+
+<br><br>
+
+My goal is to grow as a professional developer by working on impactful projects where I can apply my technical skills in real-world applications.
+</p>
+
+
+                        </div>
+                    </div>
+                    
+                    <h2 style="font-size: 36px; margin-bottom: 40px;">Projects</h2>
+
+                    <div style="display: flex; flex-direction: column; gap: 30px; align-items: center; max-width: 900px; margin: auto;">
+
+                        <div style="background-color: #1f1f1f; padding: 25px; border-radius: 20px; width: 100%;">
+    <h3 style="color: #00c6ff;">TechHeaven – Music Streaming Web Application</h3>
+    <p style="color: #ddd; margin-top: 10px;">
+        Developed a responsive music streaming web application using HTML, CSS, Tailwind CSS, JavaScript, and React JS. Implemented Firebase Authentication and integrated Firebase Realtime Database for managing user data and music-related information.
+    </p>
+    <p style="color:#aaa; margin-top: 8px;">
+        Focus: React components, Firebase integration, authentication, and performance optimization.
+    </p>
+</div>
+
+<div style="background-color: #1f1f1f; padding: 25px; border-radius: 20px; width: 100%;">
+    <h3 style="color: #00c6ff;">User Login System with RegEx Validation</h3>
+    <p style="color: #ddd; margin-top: 10px;">
+        Built secure login and registration pages using HTML, CSS, and JavaScript. Implemented Regular Expressions (RegEx) to validate email formats and enforce strong password policies with real-time DOM-based feedback.
+    </p>
+    <p style="color:#aaa; margin-top: 8px;">
+        Focus: Form validation, DOM manipulation, and improved user experience.
+    </p>
+</div>
+
+<div style="background-color: #1f1f1f; padding: 25px; border-radius: 20px; width: 100%;">
+    <h3 style="color: #00c6ff;">Neuro Roads – AI-Based Vehicle Control Concept</h3>
+    <p style="color: #ddd; margin-top: 10px;">
+        Designed an AI-driven vehicle control system concept for physically challenged individuals. Worked on system architecture design and workflow analysis to outline how AI models and control mechanisms could enable safer, more accessible vehicle operation.
+    </p>
+    <p style="color:#aaa; margin-top: 8px;">
+        Focus: Concept design, system architecture, and assistive technology.
+    </p>
+</div>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <script>
+        function toggleMenu() {
+            var hamb = document.querySelector('.hamb');
+            var nav = document.querySelector('.nav-list');
+            hamb.classList.toggle('click');
+            nav.classList.toggle('active');
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Harish Raghavender S</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        body,
+        html {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+        
+        /* Ensure the main container scrolls if content is too tall */
+        .contact-section {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #121212;
+            overflow-y: auto;
+        }
+        
+        .contact-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 30px 20px;
+            overflow-y: auto; /* Scroll inside container if needed */
+        }
+        
+        .contact-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            width: 100%;
+            background-color: #1e1e1e;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0, 198, 255, 0.2);
+            flex-direction: column;
+        }
+        
+        .contact-info {
+            background-color: #2b2b2b;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 198, 255, 0.2);
+            color: white;
+            width: 100%;
+            text-align: left;
+        }
+        
+        input,
+        textarea {
+            background-color: #2b2b2b;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            border: none;
+            width: 100%;
+        }
+        
+        input::placeholder,
+        textarea::placeholder {
+            color: #aaa;
+        }
+        
+        button {
+            padding: 15px;
+            background: #00c6ff;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+        }
+        
+        .contact-heading {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        form {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%;
+        }
+        
+        @media (max-width: 600px) {
+            .contact-container {
+                padding: 30px 10px;
+            }
+            .contact-box {
+                padding: 25px 20px;
+                gap: 30px;
+            }
+            .contact-heading {
+                font-size: 20px;
+            }
+            input,
+            textarea,
+            button {
+                font-size: 15px;
+                padding: 12px;
+            }
+            .contact-info {
+                padding: 20px;
+                font-size: 14px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="main-width">
+            
+            <header>
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <span class="custom-logo">HR</span>
+                </a>
+
+                <nav>
+                    <div class="hamb" onclick="toggleMenu()">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About me</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                        <li>
+                            <a href="Harish_Raghavender_S_Resume.pdf" target="_blank">
+                                <i class="fa-solid fa-file-arrow-down"></i> Resume
+                            </a>
+                        </li>
+                        <li class="btn"><a href="contact.html">Contact Me</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <div class="contact-container">
+                <div class="contact-box">
+                    <div class="contact-heading">
+                       Let’s Connect & Collaborate
+                    </div>
+
+                    <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+    <label>
+        Your Email:
+        <input type="email" name="email" required>
+    </label>
+
+    <label>
+        Phone Number:
+        <input type="tel" name="phone" placeholder="Your Phone Number" required>
+    </label>
+
+    <label>
+        Your Message:
+        <textarea name="message" required></textarea>
+    </label>
+
+    <button type="submit">Send</button>
+
+</form>
+
+
+
+                    <div class="contact-info">
+                        <p><span style="color: #ff0000;">🌍</span> <strong style="color: white;">Location:</strong> <span style="color: white;">Chennai, India</span></p>
+                        <p><a href="mailto:harishraghavender078@gmail.com" style="color: #ff0000;"><i class="fa fa-envelope" style="color: #ff0000;"></i> <span style="color: #00c6ff;">Email</span></a></p>
+                        <p><a href="https://www.linkedin.com/in/harish-raghavender-s-a913653b0" target="_blank" style="color: #00c6ff;"><i class="fa-brands fa-linkedin" style="color: #00c6ff;"></i> <span style="color: #00c6ff;">LinkedIn</span></a></p>
+                        
+                        <p><a href="https://github.com/harishraghavenders631-sys" target="_blank" style="color: #00c6ff;"><i class="fa-brands fa-github" style="color: white;"></i> <span style="color: #00c6ff;">GitHub</span></a></p>
+                        <p><a href="https://leetcode.com/u/aLni3gxns7/" target="_blank" style="color: #00c6ff;"><i class="fa-solid fa-code" style="color:#00c6ff;"></i> <span style="color: #00c6ff;">LeetCode</span></a></p>
+                        <p>
+    <i class="fa-solid fa-phone" style="color:#00c6ff;"></i>
+    <strong style="color:#00c6ff;"> Phone:</strong>
+    <a href="tel:+919445975490" style="color:#00c6ff; text-decoration:none;">
+        +91 9445975490
+    </a>
+</p>
+
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <script>
+        function toggleMenu() {
+            var hamb = document.querySelector('.hamb');
+            var nav = document.querySelector('.nav-list');
+            hamb.classList.toggle('click');
+            nav.classList.toggle('active');
+        }
+    </script>
+    
+
+
+</body>
+</html>
